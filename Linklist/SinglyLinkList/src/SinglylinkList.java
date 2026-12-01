@@ -53,6 +53,17 @@ public class SinglylinkList {
          System.out.println("NULL");
      }
 
+     public void    reverseList ()    {
+        Node prev =  null  ;
+        Node curr = head  ;
+        while (curr != null  ) {
+            Node next = curr.next  ;
+            curr.next = prev ;
+            prev = curr  ;
+            curr = next  ;
+        }
+         head  = prev   ;
+     }
     public static void main(String[] args) {
       SinglylinkList s = new SinglylinkList() ;
       s.inset(1);
@@ -63,6 +74,8 @@ public class SinglylinkList {
 //      s.deleteFromBeging();
 //       s.display() ;
        s.deleteFromMiddle( 2  );
+       s.display();
+       s.reverseList();
        s.display();
     }
 

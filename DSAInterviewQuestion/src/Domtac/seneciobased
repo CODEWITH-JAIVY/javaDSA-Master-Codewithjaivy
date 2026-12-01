@@ -1,0 +1,27 @@
+Suppose you are working on a high-traffic payment system where approximately 50 concurrent threads are processing payment requests within a millisecond, and the database suddenly receives millions of records.
+1. How would you handle this large volume of data and improve database performance?
+2. How would you implement database partitioning to handle millions of transactions efficiently?
+3. If you implement hash-based partitioning using customer_id as the partition key, what are its benefits?
+4. What are the advantages and disadvantages of hash-based partitioning using customer_id?
+5. Apart from hash-based partitioning, what other partitioning technique can you use, such as range-based partitioning?
+6. What is the difference between hash-based partitioning and range-based partitioning?
+7. Which partitioning strategy would you prefer for a high-traffic payment system, and why?
+
+
+
+
+Suppose you have a system with a fixed thread pool of 50 threads, and each API request takes 20 milliseconds to complete its execution.
+1. How many API requests can the system execute per second?
+2. If all 50 threads are busy executing API requests and a 51st request arrives, what will happen to that request?
+3. How does the thread pool handle additional requests when all threads are occupied?
+4. What happens if the thread pool's waiting queue is also full?
+5. How would you improve the system's throughput to handle more concurrent API requests?
+6. What happens if you increase the thread pool size from 50 to 100? Will the system's performance always increase?
+7. How would you handle thread pool exhaustion in a high-traffic payment system?
+
+
+
+
+
+
+
