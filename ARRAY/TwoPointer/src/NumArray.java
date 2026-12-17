@@ -1,3 +1,6 @@
+import java.util.HashMap;
+import java.util.Map;
+
 class NumArray {
 //   int [] arr  ;
 //    public NumArray(int[] nums) {
@@ -19,6 +22,7 @@ class NumArray {
     int prefix  []  ;
      public  NumArray( int  [] arr  ) {
           this.arr  = arr  ;
+           Map< Integer , Integer  > map  = new HashMap<>() ;
 
          int size = arr.length  ;
           prefix = new int[size] ;
